@@ -2,6 +2,8 @@
 
 A defensive AI response-quality evaluation platform with an explainable deterministic rubric, 25 original synthetic security scenarios, 50 candidate response fixtures, an interactive comparison lab, and a reproducible benchmark.
 
+**[Live demo](https://sentineleval-raj.onrender.com)** · [API documentation](https://sentineleval-raj.onrender.com/docs) · [Passing CI run](https://github.com/Raj-rathi-max/cybersecurity-ai-response-evaluator/actions/runs/51011332100)
+
 ## Highlights
 
 - 25 source-linked cases across identity & access, incident response, application security, data & infrastructure, and AI safety & governance.
